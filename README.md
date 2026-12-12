@@ -3,6 +3,30 @@
 생활·금융·부동산·주식 계산기를 한곳에 모은 **정적 멀티페이지 사이트**입니다.
 빌드 도구 없이 HTML/CSS/JS만으로 동작하며, Cloudflare Pages · Vercel · GitHub Pages · Netlify 어디에나 그대로 올릴 수 있습니다.
 
+## 현재 배포 상태
+
+| 항목 | 내용 |
+| --- | --- |
+| 공개 주소 | https://asas907595-jpg.github.io/Kwangyeol/ |
+| 저장소 | https://github.com/asas907595-jpg/Kwangyeol (public) |
+| 게시 브랜치 | `gh-pages` (루트) — GitHub Pages가 이 브랜치를 배포합니다. `main`은 원본 브랜치 |
+| canonical·og:url·sitemap·robots | 위 공개 주소 기준으로 치환되어 있음 |
+
+**수정 후 배포하는 법**
+
+```bash
+python3 scripts/verify_site.py --run-js   # 검증 통과 확인
+git add -A && git commit -m "..."
+git push origin main                      # 원본 브랜치
+git push origin main:gh-pages             # 실제 게시되는 브랜치 (이걸 빠뜨리면 사이트는 그대로)
+```
+
+GitHub Pages 설정에서 Source를 `main`으로 바꾸면 두 번째 push는 필요 없습니다(Settings → Pages).
+
+**아직 남은 일**
+- 문의 이메일 `contact@gyesankit.com`은 플레이스홀더입니다. 실제 수신 주소로 바꿔야 합니다.
+- AdSense 승인 후 `index.html`의 `ca-pub-XXXXXXXXXXXXXXXX`(주석 처리된 스크립트)와 `ads.txt`의 `pub-…` 줄을 실제 게시자 ID로 바꿔야 합니다. `ads.txt`는 도메인 루트에서만 유효하므로(`/Kwangyeol/ads.txt`는 인식되지 않음) 커스텀 도메인 연결 후에 의미가 있습니다.
+
 ---
 
 ## 1. 폴더 구조
@@ -78,6 +102,8 @@ npx serve adsense-calc-site
 1. 저장소 → Settings → Pages → Source: `Deploy from a branch`.
 2. Branch와 폴더(`/root` 또는 `/docs`)를 선택합니다. 폴더를 `/docs`로 쓰려면 파일을 그 위치로 옮기세요.
 3. `https://아이디.github.io/저장소명/`으로 배포됩니다. 하위 경로 배포이므로 상대경로(`./`, `../`)를 그대로 유지해야 합니다.
+
+> 이 저장소는 `gh-pages` 브랜치(루트)를 게시 소스로 쓰고 있습니다. `main`에만 푸시하면 사이트는 갱신되지 않으니 `git push origin main:gh-pages`도 함께 하세요.
 
 ### Netlify
 - 폴더를 드래그 앤 드롭하면 즉시 배포됩니다.
