@@ -24,7 +24,7 @@ git push origin main:gh-pages             # 실제 게시되는 브랜치 (이�
 GitHub Pages 설정에서 Source를 `main`으로 바꾸면 두 번째 push는 필요 없습니다(Settings → Pages).
 
 **아직 남은 일**
-- 문의 이메일 `contact@gyesankit.com`은 플레이스홀더입니다. 실제 수신 주소로 바꿔야 합니다.
+- ~~문의 이메일 교체~~ 완료: 문의 수신 주소는 `asas907595@gmail.com`입니다(2026-12-13 반영).
 - AdSense 승인 후 `index.html`의 `ca-pub-XXXXXXXXXXXXXXXX`(주석 처리된 스크립트)와 `ads.txt`의 `pub-…` 줄을 실제 게시자 ID로 바꿔야 합니다. `ads.txt`는 도메인 루트에서만 유효하므로(`/Kwangyeol/ads.txt`는 인식되지 않음) 커스텀 도메인 연결 후에 의미가 있습니다.
 
 ---
@@ -126,7 +126,7 @@ grep -rl "gyesankit.com" . | xargs sed -i 's/gyesannote\.com/내도메인.com/g'
 | canonical, og:url | 모든 HTML의 `<head>` |
 | sitemap.xml의 `<loc>` | `sitemap.xml` |
 | robots.txt의 `Sitemap:` | `robots.txt` |
-| 문의 이메일 `contact@gyesankit.com` | HTML 전체, about/contact/privacy, footer |
+| 문의 이메일 (현재 `asas907595@gmail.com`) | HTML 전체, about/contact/privacy, footer |
 
 - **문의 이메일**은 실제로 수신 가능한 주소로 바꿔야 합니다. AdSense 심사에서 연락 수단이 확인됩니다.
 - 도메인 없이 `*.pages.dev` 주소만 쓸 경우 canonical을 해당 주소로 바꾸거나, 중복 색인 방지를 위해 canonical 태그를 제거하세요.

@@ -57,7 +57,7 @@ REQUIRED_ASSETS = [
 ]
 
 PREFERRED_TEXT = [
-    "contact@gyesankit.com",
+    "asas907595@gmail.com",
 ]
 
 failures = []
