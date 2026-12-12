@@ -116,7 +116,7 @@ npx serve adsense-calc-site
 
 ```bash
 # 예: gyesankit.com → 내도메인.com
-grep -rl "gyesankit.com" . | xargs sed -i 's/gyesannote\.com/내도메인.com/g'
+grep -rl "gyesankit.com" . | xargs sed -i 's/gyesankit\.com/내도메인.com/g'
 ```
 
 바꿔야 하는 항목:
